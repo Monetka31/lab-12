@@ -1,0 +1,33 @@
+PATCH /api/bookings/8 -> 200
+X-Request-Id: 816b428ddad48daa
+GET /api/debug/error -> 500
+X-Request-Id: 718d29c4e528ad37
+
+GET /api/events?type=booking_updated&user_id=1&sort=-time&limit=1
+HTTP 200
+X-Total-Count: 1
+
+{
+  "id": 3,
+  "occurred_at": "2026-12-09 15:51:00.137965+00",
+  "type": "booking_updated",
+  "category": "data",
+  "user_id": 1,
+  "user_name": "Анна Петрова",
+  "entity_type": "booking",
+  "entity_id": 8,
+  "description": "Изменено бронирование №8 (booking_date)",
+  "details": {
+    "status": [
+      "new",
+      "new"
+    ],
+    "changed": [
+      "booking_date"
+    ],
+    "booking_date": "2026-12-16",
+    "workplace_id": 1
+  },
+  "ip": "127.0.0.1",
+  "request_id": "816b428ddad48daa"
+}
