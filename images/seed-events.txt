@@ -1,0 +1,11 @@
+создано событий: 20000 за 30 дней
+  booking_updated    8583
+  booking_created    3796
+  login              3742
+  logout             2545
+  login_failed        760
+  server_error        218
+  booking_deleted     146
+  workplace_updated    133
+  workplace_created     62
+  workplace_deleted     15

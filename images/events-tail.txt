@@ -1,0 +1,8 @@
+#1      2026-12-09 15:50:59  login           Анна Петрова Вход в систему: Анна Петрова
+        details: {"role": "manager", "email": "anna@example.com"}   запрос: 89c7af294f7eb9fd
+#2      2026-12-09 15:50:59  booking_created Анна Петрова Создано бронирование «Работа с отчётом»
+        details: {"title": "Работа с отчётом", "booking_date": "2026-12-15", "workplace_id": 1}   запрос: 4bd95e88834dc1e0
+#3      2026-12-09 15:51:00  booking_updated Анна Петрова Изменено бронирование №8 (booking_date)
+        details: {"status": ["new", "new"], "changed": ["booking_date"], "booking_date": "2026-12-16", "workplace_id": 1}   запрос: 816b428ddad48daa
+#4      2026-12-09 15:51:00  server_error    Анна Петрова Ошибка сервера
+        details: {"code": 500, "file": "DebugController.php:17", "path": "/api/debug/error", "class": "RuntimeException", "method": "GET"}   запрос: 718d29c4e528ad37
